@@ -69,7 +69,7 @@ def main():
 
     client = genai.Client(api_key=api_key)
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.1-flash-lite",
         contents=PROMPT_TEMPLATE.replace("{raw_delta}", raw_delta[:80000]),
         config={"response_mime_type": "application/json"}
     )
