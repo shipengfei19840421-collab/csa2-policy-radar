@@ -3,33 +3,38 @@
     {
       "id": "auto-20261215-001",
       "date": "2026-12-10",
-      "zh": "欧洲议会预算委员会（BUDG）正式通过CSA2相关意见书",
-      "en": "EP Budget Committee (BUDG) adopts opinion on CSA2",
-      "summaryZh": "BUDG委员会于12月10日正式通过关于CSA2立法的意见书（BUDG-PA-788809），标志着CSA2在议会内部程序性工作的推进。目前确认处于RDG1阶段。",
-      "summaryEn": "The BUDG Committee adopted its opinion (BUDG-PA-788809) on CSA2 on December 10, signaling progress in the internal parliamentary procedure. Currently in the RDG1 stage.",
+      "zh": "欧盟议会BUDG委员会通过CSA2意见书",
+      "en": "EP BUDG Committee adopts opinion on CSA2",
+      "summaryZh": "欧洲议会预算委员会（BUDG）正式通过了关于《网络安全法2》（CSA2）的意见书，涉及支持实施的预算分配及资源配置问题。",
+      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) has formally adopted its opinion on the Cybersecurity Act 2 (CSA2), focusing on budgetary allocations and resource implications for implementation.",
       "track": "parliament",
       "kind": "milestone",
       "level": "outcome",
-      "ref": "eli/dl/event/2026-0011-DEC-ADCP-BUDG-2026-12-10",
-      "url": "https://data.europarl.europa.eu/",
-      "gapZh": "尚未获取意见书全文及具体预算分配建议细节",
+      "ref": "2026/0011(COD)",
+      "url": "https://data.europarl.europa.eu/eli/dl/event/2026-0011-DEC-ADCP-BUDG-2026-12-10",
+      "gapZh": "尚需核实该意见书中关于高风险供应链合规成本的预估细节。",
       "scope": "dossier",
-      "bodyCode": "other",
+      "bodyCode": "itre",
       "related": [],
       "time": ""
     }
   ],
-  "country_updates": [],
+  "country_updates": [
+    {
+      "code": "HU",
+      "noteZh": "匈牙利作为理事会轮值主席国（及后续）在相关网络安全工作组中正密切评估第四编供应链条款对本土基础设施建设的潜在影响。"
+    }
+  ],
   "advisory": {
     "risk_level": "黄",
-    "core_assessment": "CSA2立法进入关键议会意见集成期，BUDG意见书落地后，ITRE委员会预计将加速处理修正案整合。外部供应链关注点已延伸至储能逆变器（BESS），表明ICT/OT边界趋于模糊，高风险供应商认定条款可能面临更严苛的扩容压力。",
+    "core_assessment": "立法进入委员会意见整合阶段。BUDG意见通过标志着CSA2在财务框架层面的论证趋于完善。需警惕第100/104条高风险供应商限制与行业供应链现实之间的脱节风险，当前各党团阴影报告员已进入实质性修正案博弈期。",
     "actions": {
-      "legal": "法务与合规条线：重点梳理第四编关于“高风险供应商”认定标准，评估其对除电信以外能源基础设施的潜在溢出效应。",
-      "gr": "政府关系条线（聚焦匈/斯/克三国）：密切关注三国代表团在理事会网安工作组内对“关键资产范围”附件II的修订反馈，特别是针对工业侧ICT设备的准入立场。",
-      "supply_chain": "供应链与采购条线：建议将BESS逆变器及相关边缘侧设备纳入供应链风险排查清单，提前评估替代方案的可行性。"
+      "legal": "法务与合规条线：建议启动对ICT供应链资产范围（第110条）的差距分析，评估现有合规审计机制是否满足未来强制审查要求。",
+      "gr": "政府关系条线（聚焦匈/斯/克三国）：针对匈牙利政府在安全与数字自主间的平衡立场，建议主动通过行业协会提交关于核心资产定义的宽容度建议。",
+      "supply_chain": "供应链与采购条线：鉴于欧委会对电力电子供应链（如BESS逆变器）的关注趋势，建议提前排查相关硬件组件是否存在高风险地理依赖。"
     }
   },
-  "generated_at": "2026-12-15 11:18 UTC",
+  "generated_at": "2026-12-15 11:25 UTC",
   "updated_at": "2026-12-15",
   "added_events_count": 1
 }

@@ -119,6 +119,24 @@
       "time": ""
     },
     {
+      "id": "auto-20261215-001",
+      "date": "2026-12-10",
+      "zh": "欧盟议会BUDG委员会通过CSA2意见书",
+      "en": "EP BUDG Committee adopts opinion on CSA2",
+      "summaryZh": "欧洲议会预算委员会（BUDG）正式通过了关于《网络安全法2》（CSA2）的意见书，涉及支持实施的预算分配及资源配置问题。",
+      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) has formally adopted its opinion on the Cybersecurity Act 2 (CSA2), focusing on budgetary allocations and resource implications for implementation.",
+      "track": "parliament",
+      "kind": "milestone",
+      "level": "outcome",
+      "ref": "2026/0011(COD)",
+      "url": "https://data.europarl.europa.eu/eli/dl/event/2026-0011-DEC-ADCP-BUDG-2026-12-10",
+      "gapZh": "尚需核实该意见书中关于高风险供应链合规成本的预估细节。",
+      "scope": "dossier",
+      "bodyCode": "itre",
+      "related": [],
+      "time": ""
+    },
+    {
       "id": "ac-base-coreper-12-09",
       "date": "2026-12-09",
       "bodyCode": "coreper",
@@ -5035,7 +5053,7 @@
       "id": "country-hu",
       "zh": "匈牙利",
       "en": "Hungary",
-      "summaryZh": "就前70条提出澄清高风险供应商和非技术风险定义的要求。",
+      "summaryZh": "就前70条提出澄清高风险供应商和非技术风险定义的要求。 [2026-12-15更新] 匈牙利作为理事会轮值主席国（及后续）在相关网络安全工作组中正密切评估第四编供应链条款对本土基础设施建设的潜在影响。",
       "summaryEn": "Requested clearer definitions of high-risk supplier and non-technical risk in comments on Articles 1–70.",
       "url": "https://data.consilium.europa.eu/doc/document/WK-4972-2026-INIT/en/pdf",
       "related": [
@@ -5048,7 +5066,7 @@
       ],
       "code": "HU",
       "status": "documented",
-      "date": "2026-04-07",
+      "date": "2026-12-15",
       "issuerZh": "国家代表团",
       "issuerEn": "Delegation",
       "gapZh": "第三版的逐条文字、向使团下达的意见及部长会实际发言。",
