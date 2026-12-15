@@ -1,40 +1,29 @@
 {
-  "new_events": [
-    {
-      "id": "auto-20261215-001",
-      "date": "2026-12-10",
-      "zh": "欧盟议会BUDG委员会通过CSA2意见书",
-      "en": "EP BUDG Committee adopts opinion on CSA2",
-      "summaryZh": "欧洲议会预算委员会（BUDG）正式通过了关于《网络安全法2》（CSA2）的意见书，涉及支持实施的预算分配及资源配置问题。",
-      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) has formally adopted its opinion on the Cybersecurity Act 2 (CSA2), focusing on budgetary allocations and resource implications for implementation.",
-      "track": "parliament",
-      "kind": "milestone",
-      "level": "outcome",
-      "ref": "2026/0011(COD)",
-      "url": "https://data.europarl.europa.eu/eli/dl/event/2026-0011-DEC-ADCP-BUDG-2026-12-10",
-      "gapZh": "尚需核实该意见书中关于高风险供应链合规成本的预估细节。",
-      "scope": "dossier",
-      "bodyCode": "itre",
-      "related": [],
-      "time": ""
-    }
-  ],
+  "new_events": [],
   "country_updates": [
     {
       "code": "HU",
-      "noteZh": "匈牙利作为理事会轮值主席国（及后续）在相关网络安全工作组中正密切评估第四编供应链条款对本土基础设施建设的潜在影响。"
+      "noteZh": "目前在议会层面无针对 CSA2 的特定修正案或立场声明，需持续关注匈牙利作为成员国代表在理事会网安工作组（HWPCI）的发言倾向。"
+    },
+    {
+      "code": "SI",
+      "noteZh": "斯洛文尼亚立场平稳，未见针对供应链安全高风险认定机制提出公开反对意见。"
+    },
+    {
+      "code": "HR",
+      "noteZh": "克罗地亚目前未表现出对关键资产范围（附件II）的实质性修正意向，保持审慎态度。"
     }
   ],
   "advisory": {
     "risk_level": "黄",
-    "core_assessment": "立法进入委员会意见整合阶段。BUDG意见通过标志着CSA2在财务框架层面的论证趋于完善。需警惕第100/104条高风险供应商限制与行业供应链现实之间的脱节风险，当前各党团阴影报告员已进入实质性修正案博弈期。",
+    "core_assessment": "CSA2 立法进入委员会意见收官期，BUDG（预算）委员会于12月10日通过意见，标志着跨委员会咨询阶段接近尾声。当前重点已从初始法案审议转移至各委员会意见的协调，尤其是 ITRE 牵头下的修正案整合，需警惕供应链安全条款在后续闭门磋商中被政治化。",
     "actions": {
-      "legal": "法务与合规条线：建议启动对ICT供应链资产范围（第110条）的差距分析，评估现有合规审计机制是否满足未来强制审查要求。",
-      "gr": "政府关系条线（聚焦匈/斯/克三国）：针对匈牙利政府在安全与数字自主间的平衡立场，建议主动通过行业协会提交关于核心资产定义的宽容度建议。",
-      "supply_chain": "供应链与采购条线：鉴于欧委会对电力电子供应链（如BESS逆变器）的关注趋势，建议提前排查相关硬件组件是否存在高风险地理依赖。"
+      "legal": "密切监控 ITRE 关于 ICT 供应链安全定义的技术性修正案，特别是涉及“高风险供应商”认定程序的法理漏洞。",
+      "gr": "建议针对匈牙利、斯洛文尼亚及克罗地亚驻布鲁塞尔代表团进行定向游说，重点阐述过于激进的供应链禁令对中小市场数字化建设的成本影响。",
+      "supply_chain": "针对新兴的 BESS 逆变器网安标准趋势（ESS News 提及），评估其对现存 ICT 供应链安全合规架构的溢出效应及潜在合规成本。"
     }
   },
-  "generated_at": "2026-12-15 11:25 UTC",
+  "generated_at": "2026-12-15 14:42 UTC",
   "updated_at": "2026-12-15",
-  "added_events_count": 1
+  "added_events_count": 0
 }
