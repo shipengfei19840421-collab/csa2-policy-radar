@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-11-29",
+  "added_events_count": 0,
+  "advisory": {
+    "risk_level": "绿",
+    "core_assessment": "在线雷达已初始化完成，基线数据已同步。请在 GitHub Actions 中点击 Run workflow 触发首次全网采集与 AI 研判。",
+    "actions": {
+      "legal": "等待首次采集后生成合规研判。",
+      "gr": "重点跟踪匈牙利(HU)、斯洛文尼亚(SI)、克罗地亚(HR)最新动向。",
+      "supply_chain": "等待首次采集后更新第四编条款影响评估。"
+    }
+  }
+}
