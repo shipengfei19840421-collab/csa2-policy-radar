@@ -1,0 +1,43 @@
+name: CSA2 Radar Auto-Update
+
+on:
+  schedule:
+    - cron: '0 6,13 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: 1. 抓取多源最新情报
+        run: python scripts/collector.py
+
+      - name: 2. AI 研判与行动建议生成
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/analyzer.py
+
+      - name: 3. 合并数据并更新在线雷达
+        run: python scripts/merge_to_radar.py
+
+      - name: 4. 提交变更并刷新网页
+        run: |
+          git config user.name "CSA2-Radar-Bot"
+          git config user.email "bot@csa2-radar.local"
+          git add data/
+          git diff --staged --quiet || git commit -m "chore: auto-update CSA2 radar $(date +%Y-%m-%d)"
+          git push
