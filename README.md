@@ -35,3 +35,4 @@ python scripts/init_from_offline.py
 ### 5. 首次手动触发验证
 进入仓库 **Actions** 标签页 → 选择 **CSA2 Radar Auto-Update** → 点击 **Run workflow**。
 运行完成后，访问 `https://<你的用户名>.github.io/<仓库名>/` 即可查看在线雷达与顶部每日研判看板。
+ 
