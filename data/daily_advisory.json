@@ -3,36 +3,31 @@
     {
       "id": "auto-20261216-001",
       "date": "2026-12-10",
-      "zh": "欧洲议会预算委员会 (BUDG) 通过关于 CSA2 的意见报告",
-      "en": "EP Budget Committee (BUDG) adopts opinion on CSA2",
-      "summaryZh": "欧洲议会预算委员会正式采纳关于 CSA2 (2026/0011(COD)) 的意见报告，标志着在处理 ENISA 职能扩展及后续财务影响的程序上取得进展。",
-      "summaryEn": "The BUDG Committee has formally adopted its opinion on the CSA2 file, marking progress in the legislative process regarding the budgetary implications of ENISA's mandate expansion.",
+      "zh": "欧洲议会预算委员会(BUDG)通过关于CSA2的意见",
+      "en": "European Parliament BUDG Committee adopted opinion on CSA2",
+      "summaryZh": "欧洲议会预算委员会(BUDG)已通过关于CSA2(2026/0011(COD))的预算评估意见报告，该步骤标志着议会各附属委员会意见征询流程进入尾声。",
+      "summaryEn": "The BUDG Committee has adopted its opinion on the CSA2 file (2026/0011(COD)), marking a key step in the parliamentary committee opinion phase.",
       "track": "parliament",
       "kind": "milestone",
       "level": "outcome",
       "ref": "2026-0011-DEC-ADCP-BUDG",
       "url": "https://data.europarl.europa.eu/",
-      "gapZh": "需进一步获取预算报告的具体修正案文本，分析其对 ENISA 监管能力扩张的拨款建议。",
+      "gapZh": "需进一步获取BUDG委员会意见报告的具体修正案文本，以评估其对供应链安全合规预算及ENISA扩权成本的影响。",
       "scope": "dossier",
-      "bodyCode": "other"
+      "bodyCode": "itre"
     }
   ],
-  "country_updates": [
-    {
-      "code": "HU",
-      "noteZh": "目前在议会层面，匈牙利相关代表团正密切关注关于‘数字主权’的特别研究项目（CUSP），该项目可能对匈政府立场产生潜在影响。"
-    }
-  ],
+  "country_updates": [],
   "advisory": {
-    "risk_level": "黄",
-    "core_assessment": "CSA2 立法已进入议会委员会意见征集收尾阶段（BUDG 及 IMCO 已完成意见采纳），立法重心正从各委员会讨论转向 ITRE 的综合报告阶段。由于欧盟近期将高风险依赖审查扩大至储能逆变器等基础设施领域，预计 CSA2 第四编中关于关键资产的界定将面临更严苛的扩容压力。",
+    "risk_level": "绿",
+    "core_assessment": "立法工作正按部就班推进，随着IMCO(11月)和BUDG(12月)委员会意见完成采纳，ITRE委员会的报告撰写及后续投票已进入关键议程窗口，重点需关注各党团影子报告员在ICT供应链条款上的立场妥协。",
     "actions": {
-      "legal": "法务与合规条线：建议重点评估 BUDG 意见中关于 ENISA 合规审计资源配置的条款，以防范未来强制认证的额外成本。",
-      "gr": "政府关系条线（聚焦匈/斯/克三国）：密切关注匈牙利在欧盟理事会中对于数字基础设施自主权与监管成本平衡的立场，利用当地相关 CEPS 研究背景进行政策游说。",
-      "supply_chain": "供应链与采购条线：参考欧盟对储能逆变器的高风险认定动向，针对 RAN 及卫星网资产，提前制定针对高风险供应商识别机制的供应链韧性预案。"
+      "legal": "密切跟踪ITRE委员会关于第四编供应链安全条款的最新修正案建议，特别是针对高风险供应商认定机制的定义细节。",
+      "gr": "目前匈牙利、斯洛文尼亚及克罗地亚未出现异常反馈，建议在下轮理事会工作组会议前保持常态化接触，确保核心诉求在关键谈判中被采纳。",
+      "supply_chain": "提前模拟基于《第110条》附件II关键资产范围的合规压力测试，关注远程运维限制对现有全球供应体系的潜在审计影响。"
     }
   },
-  "generated_at": "2026-12-16 06:33 UTC",
+  "generated_at": "2026-12-16 13:43 UTC",
   "updated_at": "2026-12-16",
   "added_events_count": 0
 }
