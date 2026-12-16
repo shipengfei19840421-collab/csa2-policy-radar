@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "events": [
     {
       "id": "ac-base-coreper-12-21",
@@ -5053,7 +5053,7 @@
       "id": "country-hu",
       "zh": "匈牙利",
       "en": "Hungary",
-      "summaryZh": "就前70条提出澄清高风险供应商和非技术风险定义的要求。 [2026-12-15更新] 匈牙利作为理事会轮值主席国（及后续）在相关网络安全工作组中正密切评估第四编供应链条款对本土基础设施建设的潜在影响。 [2026-12-15更新] 目前在议会层面无针对 CSA2 的特定修正案或立场声明，需持续关注匈牙利作为成员国代表在理事会网安工作组（HWPCI）的发言倾向。",
+      "summaryZh": "就前70条提出澄清高风险供应商和非技术风险定义的要求。 [2026-12-15更新] 匈牙利作为理事会轮值主席国（及后续）在相关网络安全工作组中正密切评估第四编供应链条款对本土基础设施建设的潜在影响。 [2026-12-15更新] 目前在议会层面无针对 CSA2 的特定修正案或立场声明，需持续关注匈牙利作为成员国代表在理事会网安工作组（HWPCI）的发言倾向。 [2026-12-16更新] 目前在议会层面，匈牙利相关代表团正密切关注关于‘数字主权’的特别研究项目（CUSP），该项目可能对匈政府立场产生潜在影响。",
       "summaryEn": "Requested clearer definitions of high-risk supplier and non-technical risk in comments on Articles 1–70.",
       "url": "https://data.consilium.europa.eu/doc/document/WK-4972-2026-INIT/en/pdf",
       "related": [
@@ -5066,7 +5066,7 @@
       ],
       "code": "HU",
       "status": "documented",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "issuerZh": "国家代表团",
       "issuerEn": "Delegation",
       "gapZh": "第三版的逐条文字、向使团下达的意见及部长会实际发言。",
