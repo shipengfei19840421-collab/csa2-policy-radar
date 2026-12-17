@@ -1,33 +1,40 @@
 {
   "new_events": [
     {
-      "id": "auto-20261216-001",
+      "id": "auto-20261217-001",
       "date": "2026-12-10",
-      "zh": "欧洲议会预算委员会(BUDG)通过关于CSA2的意见",
-      "en": "European Parliament BUDG Committee adopted opinion on CSA2",
-      "summaryZh": "欧洲议会预算委员会(BUDG)已通过关于CSA2(2026/0011(COD))的预算评估意见报告，该步骤标志着议会各附属委员会意见征询流程进入尾声。",
-      "summaryEn": "The BUDG Committee has adopted its opinion on the CSA2 file (2026/0011(COD)), marking a key step in the parliamentary committee opinion phase.",
+      "zh": "欧洲议会预算委员会 (BUDG) 通过关于 CSA2 的意见报告",
+      "en": "EP Committee on Budgets (BUDG) adopts opinion on CSA2",
+      "summaryZh": "欧洲议会预算委员会 (BUDG) 于 2026 年 12 月 10 日正式通过关于 CSA2 立法文件的意见报告（BUDG-AD-788809），该事项已正式归档。",
+      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) formally adopted its opinion (BUDG-AD-788809) on the CSA2 dossier on December 10, 2026.",
       "track": "parliament",
       "kind": "milestone",
       "level": "outcome",
-      "ref": "2026-0011-DEC-ADCP-BUDG",
-      "url": "https://data.europarl.europa.eu/",
-      "gapZh": "需进一步获取BUDG委员会意见报告的具体修正案文本，以评估其对供应链安全合规预算及ENISA扩权成本的影响。",
+      "ref": "BUDG-AD-788809",
+      "url": "https://data.europarl.europa.eu/eli/dl/proc/2026-0011",
+      "gapZh": "需进一步获取预算委员会意见中涉及 ENISA 资源配置及高风险供应链合规成本的具体修正建议。",
       "scope": "dossier",
-      "bodyCode": "itre"
+      "bodyCode": "itre",
+      "related": [],
+      "time": ""
     }
   ],
-  "country_updates": [],
+  "country_updates": [
+    {
+      "code": "HU",
+      "noteZh": "暂无针对 CSA2 的具体政策更新。目前匈牙利政府对 ICT 供应链限制持谨慎态度，正密切观察德国与波兰在核心资产定义上的立场。"
+    }
+  ],
   "advisory": {
-    "risk_level": "绿",
-    "core_assessment": "立法工作正按部就班推进，随着IMCO(11月)和BUDG(12月)委员会意见完成采纳，ITRE委员会的报告撰写及后续投票已进入关键议程窗口，重点需关注各党团影子报告员在ICT供应链条款上的立场妥协。",
+    "risk_level": "黄",
+    "core_assessment": "CSA2 立法在议会层面进入意见整合期，预算委员会意见的通过标志着合规成本评估成为重点。目前核心分歧在于对高风险供应商的远程运维限制，相关修正案（ITRE AMs）已进入细化讨论阶段。",
     "actions": {
-      "legal": "密切跟踪ITRE委员会关于第四编供应链安全条款的最新修正案建议，特别是针对高风险供应商认定机制的定义细节。",
-      "gr": "目前匈牙利、斯洛文尼亚及克罗地亚未出现异常反馈，建议在下轮理事会工作组会议前保持常态化接触，确保核心诉求在关键谈判中被采纳。",
-      "supply_chain": "提前模拟基于《第110条》附件II关键资产范围的合规压力测试，关注远程运维限制对现有全球供应体系的潜在审计影响。"
+      "legal": "建议分析 BUDG-AD-788809 报告，评估 ENISA 监管职能扩张对企业合规审计带来的潜在财政与行政负担。",
+      "gr": "在匈、斯、克三国重点关注其对“关键资产范围（附件 II）”的定义倾向，优先与各成员国电信部门沟通以确保供应链替换过渡期（36个月）的稳定性。",
+      "supply_chain": "针对高风险供应商认定，建议提前对 RAN 及核心网业务进行压力测试，重点评估在满足远程运维限制下的运营合规性缺口。"
     }
   },
-  "generated_at": "2026-12-16 13:43 UTC",
-  "updated_at": "2026-12-16",
-  "added_events_count": 0
+  "generated_at": "2026-12-17 06:35 UTC",
+  "updated_at": "2026-12-17",
+  "added_events_count": 1
 }
