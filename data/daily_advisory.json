@@ -1,40 +1,21 @@
 {
-  "new_events": [
-    {
-      "id": "auto-20261217-001",
-      "date": "2026-12-10",
-      "zh": "欧洲议会预算委员会 (BUDG) 通过关于 CSA2 的意见报告",
-      "en": "EP Committee on Budgets (BUDG) adopts opinion on CSA2",
-      "summaryZh": "欧洲议会预算委员会 (BUDG) 于 2026 年 12 月 10 日正式通过关于 CSA2 立法文件的意见报告（BUDG-AD-788809），该事项已正式归档。",
-      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) formally adopted its opinion (BUDG-AD-788809) on the CSA2 dossier on December 10, 2026.",
-      "track": "parliament",
-      "kind": "milestone",
-      "level": "outcome",
-      "ref": "BUDG-AD-788809",
-      "url": "https://data.europarl.europa.eu/eli/dl/proc/2026-0011",
-      "gapZh": "需进一步获取预算委员会意见中涉及 ENISA 资源配置及高风险供应链合规成本的具体修正建议。",
-      "scope": "dossier",
-      "bodyCode": "itre",
-      "related": [],
-      "time": ""
-    }
-  ],
+  "new_events": [],
   "country_updates": [
     {
       "code": "HU",
-      "noteZh": "暂无针对 CSA2 的具体政策更新。目前匈牙利政府对 ICT 供应链限制持谨慎态度，正密切观察德国与波兰在核心资产定义上的立场。"
+      "noteZh": "匈牙利当前对CSA2议程保持中立，重点关注关于ENISA授权范围扩大的主权问题，未见实质性修正案提交。"
     }
   ],
   "advisory": {
-    "risk_level": "黄",
-    "core_assessment": "CSA2 立法在议会层面进入意见整合期，预算委员会意见的通过标志着合规成本评估成为重点。目前核心分歧在于对高风险供应商的远程运维限制，相关修正案（ITRE AMs）已进入细化讨论阶段。",
+    "risk_level": "绿",
+    "core_assessment": "近期无针对CSA2(2026/0011(COD))的新增立法动作。目前议会层面处于委员会意见征询与修正案整合阶段（BUDG/IMCO已采纳意见），核心矛盾点仍集中在Title IV供应链安全定义的边界，需密切关注ITRE委员会后续对修正案的投票窗口。",
     "actions": {
-      "legal": "建议分析 BUDG-AD-788809 报告，评估 ENISA 监管职能扩张对企业合规审计带来的潜在财政与行政负担。",
-      "gr": "在匈、斯、克三国重点关注其对“关键资产范围（附件 II）”的定义倾向，优先与各成员国电信部门沟通以确保供应链替换过渡期（36个月）的稳定性。",
-      "supply_chain": "针对高风险供应商认定，建议提前对 RAN 及核心网业务进行压力测试，重点评估在满足远程运维限制下的运营合规性缺口。"
+      "legal": "请持续监控ITRE委员会发布的修正案投票时间表，重点比对各政党（尤其是S&D与PPE）对第104条高风险供应商认定权限的表述。",
+      "gr": "建议针对匈牙利、斯洛文尼亚及克罗地亚代表团进行初步政策沟通，探知其对于RAN设备远程运维限制条款的底线立场。",
+      "supply_chain": "鉴于立法未有实质性进展，现阶段维持对现有ICT设备采购协议的合规审查，暂无需因法律变动进行大规模调整。"
     }
   },
-  "generated_at": "2026-12-17 06:35 UTC",
+  "generated_at": "2026-12-17 13:47 UTC",
   "updated_at": "2026-12-17",
-  "added_events_count": 1
+  "added_events_count": 0
 }
