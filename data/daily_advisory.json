@@ -1,48 +1,33 @@
 {
   "new_events": [
     {
-      "id": "auto-20261210-001",
+      "id": "auto-20261218-001",
       "date": "2026-12-10",
-      "zh": "欧洲议会预算委员会(BUDG)通过关于CSA2的意见报告",
-      "en": "EP Committee on Budgets (BUDG) adopted opinion on CSA2",
-      "summaryZh": "欧洲议会BUDG委员会通过了针对CSA2（2026/0011(COD)）的意见报告（BUDG-AD-788809），旨在评估ENISA新职能及ICT供应链安全相关措施的预算影响。",
-      "summaryEn": "The EP Committee on Budgets (BUDG) adopted its opinion (BUDG-AD-788809) regarding CSA2, focusing on the budgetary implications of new ENISA functions and ICT supply chain security measures.",
+      "zh": "欧盟议会预算委员会 (BUDG) 通过 CSA2 预算相关意见",
+      "en": "European Parliament BUDG Committee adopts opinion on CSA2",
+      "summaryZh": "欧洲议会预算委员会正式采纳了关于 CSA2 立法的预算意见 (BUDG-AD-788809)，该程序已记录在案。",
+      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) has formally adopted its opinion on the CSA2 legislative proposal (BUDG-AD-788809).",
       "track": "parliament",
       "kind": "milestone",
       "level": "outcome",
       "ref": "BUDG-AD-788809",
-      "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.html",
-      "gapZh": "需进一步核实BUDG对供应链安全强制合规项下额外行政成本的资金分配比例。",
+      "url": "https://data.europarl.europa.eu/eli/dl/proc/2026-0011",
+      "gapZh": "缺乏意见书的具体预算影响分析细节。",
       "scope": "dossier",
-      "bodyCode": "other",
-      "related": [],
-      "time": ""
+      "bodyCode": "itre"
     }
   ],
-  "country_updates": [
-    {
-      "code": "HU",
-      "noteZh": "匈牙利作为近期活跃成员国，尚未在程序快照中体现针对CSA2的具体修正案偏好，建议密切关注其在电信工作组的发言。"
-    },
-    {
-      "code": "SI",
-      "noteZh": "暂无关于ICT供应链安全特定法规条款的官方立场披露。"
-    },
-    {
-      "code": "HR",
-      "noteZh": "暂无关于RAN资产豁免或高风险供应商认定标准的直接动态。"
-    }
-  ],
+  "country_updates": [],
   "advisory": {
     "risk_level": "黄",
-    "core_assessment": "立法工作平稳推进，议会各委员会意见陆续交付（IMCO 11月、BUDG 12月），目前ITRE领先的报告程序已完成修正案归档。关注焦点正从原则性框架转向预算与具体执行权力的落实。目前无针对高风险供应商定义的实质性妥协文本流出，仍处于委员会审议阶段。",
+    "core_assessment": "CSA2 立法进入委员会意见整合的关键窗口期。议会各专门委员会（如 BUDG 和 IMCO）已陆续完成意见采纳，下一步重心将转向 ITRE 牵头委员会的汇总分析与后续的妥协文本草拟。目前立法节奏正常，尚未出现针对高风险供应商认定的实质性政治阻碍。",
     "actions": {
-      "legal": "持续监控ITRE lead报告的最终修订案，特别留意有关‘远程运维限制’在定义上的扩张条款。",
-      "gr": "针对匈、斯、克三国代表团，应重点游说其在理事会层面推动高风险供应商定义的‘透明度与客观性’，防止过度自由裁量。",
-      "supply_chain": "评估未来36个月的强制更换成本，建议将合规准备金纳入下一年度财务规划。"
+      "legal": "密切监控 ITRE 委员会整合各方修正案的汇总草案，重点评估其对 ICT 供应链安全合规性定义的微调。",
+      "gr": "继续保持与匈牙利、斯洛文尼亚及克罗地亚驻欧议会代表的接触，尤其需关注他们在数字主权议题上的立场与 ITRE 主流意见是否存在分歧。",
+      "supply_chain": "针对第四编中远程运维限制的条款进行压力测试，提前准备应对潜在的合规变更需求。"
     }
   },
-  "generated_at": "2026-12-18 06:31 UTC",
+  "generated_at": "2026-12-18 13:41 UTC",
   "updated_at": "2026-12-18",
-  "added_events_count": 1
+  "added_events_count": 0
 }
