@@ -1,21 +1,48 @@
 {
-  "new_events": [],
+  "new_events": [
+    {
+      "id": "auto-20261210-001",
+      "date": "2026-12-10",
+      "zh": "欧洲议会预算委员会(BUDG)通过关于CSA2的意见报告",
+      "en": "EP Committee on Budgets (BUDG) adopted opinion on CSA2",
+      "summaryZh": "欧洲议会BUDG委员会通过了针对CSA2（2026/0011(COD)）的意见报告（BUDG-AD-788809），旨在评估ENISA新职能及ICT供应链安全相关措施的预算影响。",
+      "summaryEn": "The EP Committee on Budgets (BUDG) adopted its opinion (BUDG-AD-788809) regarding CSA2, focusing on the budgetary implications of new ENISA functions and ICT supply chain security measures.",
+      "track": "parliament",
+      "kind": "milestone",
+      "level": "outcome",
+      "ref": "BUDG-AD-788809",
+      "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.html",
+      "gapZh": "需进一步核实BUDG对供应链安全强制合规项下额外行政成本的资金分配比例。",
+      "scope": "dossier",
+      "bodyCode": "other",
+      "related": [],
+      "time": ""
+    }
+  ],
   "country_updates": [
     {
       "code": "HU",
-      "noteZh": "匈牙利当前对CSA2议程保持中立，重点关注关于ENISA授权范围扩大的主权问题，未见实质性修正案提交。"
+      "noteZh": "匈牙利作为近期活跃成员国，尚未在程序快照中体现针对CSA2的具体修正案偏好，建议密切关注其在电信工作组的发言。"
+    },
+    {
+      "code": "SI",
+      "noteZh": "暂无关于ICT供应链安全特定法规条款的官方立场披露。"
+    },
+    {
+      "code": "HR",
+      "noteZh": "暂无关于RAN资产豁免或高风险供应商认定标准的直接动态。"
     }
   ],
   "advisory": {
-    "risk_level": "绿",
-    "core_assessment": "近期无针对CSA2(2026/0011(COD))的新增立法动作。目前议会层面处于委员会意见征询与修正案整合阶段（BUDG/IMCO已采纳意见），核心矛盾点仍集中在Title IV供应链安全定义的边界，需密切关注ITRE委员会后续对修正案的投票窗口。",
+    "risk_level": "黄",
+    "core_assessment": "立法工作平稳推进，议会各委员会意见陆续交付（IMCO 11月、BUDG 12月），目前ITRE领先的报告程序已完成修正案归档。关注焦点正从原则性框架转向预算与具体执行权力的落实。目前无针对高风险供应商定义的实质性妥协文本流出，仍处于委员会审议阶段。",
     "actions": {
-      "legal": "请持续监控ITRE委员会发布的修正案投票时间表，重点比对各政党（尤其是S&D与PPE）对第104条高风险供应商认定权限的表述。",
-      "gr": "建议针对匈牙利、斯洛文尼亚及克罗地亚代表团进行初步政策沟通，探知其对于RAN设备远程运维限制条款的底线立场。",
-      "supply_chain": "鉴于立法未有实质性进展，现阶段维持对现有ICT设备采购协议的合规审查，暂无需因法律变动进行大规模调整。"
+      "legal": "持续监控ITRE lead报告的最终修订案，特别留意有关‘远程运维限制’在定义上的扩张条款。",
+      "gr": "针对匈、斯、克三国代表团，应重点游说其在理事会层面推动高风险供应商定义的‘透明度与客观性’，防止过度自由裁量。",
+      "supply_chain": "评估未来36个月的强制更换成本，建议将合规准备金纳入下一年度财务规划。"
     }
   },
-  "generated_at": "2026-12-17 13:47 UTC",
-  "updated_at": "2026-12-17",
-  "added_events_count": 0
+  "generated_at": "2026-12-18 06:31 UTC",
+  "updated_at": "2026-12-18",
+  "added_events_count": 1
 }
