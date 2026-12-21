@@ -1,33 +1,16 @@
 {
-  "new_events": [
-    {
-      "id": "auto-20261218-001",
-      "date": "2026-12-10",
-      "zh": "欧盟议会预算委员会 (BUDG) 通过 CSA2 预算相关意见",
-      "en": "European Parliament BUDG Committee adopts opinion on CSA2",
-      "summaryZh": "欧洲议会预算委员会正式采纳了关于 CSA2 立法的预算意见 (BUDG-AD-788809)，该程序已记录在案。",
-      "summaryEn": "The European Parliament's Committee on Budgets (BUDG) has formally adopted its opinion on the CSA2 legislative proposal (BUDG-AD-788809).",
-      "track": "parliament",
-      "kind": "milestone",
-      "level": "outcome",
-      "ref": "BUDG-AD-788809",
-      "url": "https://data.europarl.europa.eu/eli/dl/proc/2026-0011",
-      "gapZh": "缺乏意见书的具体预算影响分析细节。",
-      "scope": "dossier",
-      "bodyCode": "itre"
-    }
-  ],
+  "new_events": [],
   "country_updates": [],
   "advisory": {
-    "risk_level": "黄",
-    "core_assessment": "CSA2 立法进入委员会意见整合的关键窗口期。议会各专门委员会（如 BUDG 和 IMCO）已陆续完成意见采纳，下一步重心将转向 ITRE 牵头委员会的汇总分析与后续的妥协文本草拟。目前立法节奏正常，尚未出现针对高风险供应商认定的实质性政治阻碍。",
+    "risk_level": "绿",
+    "core_assessment": "CSA2立法目前处于议会委员会审议阶段，近期无实质性关键节点更新。各委员会（ITRE/IMCO/BUDG）已完成意见稿采纳，正处于影子报告员讨论修正案的深水区。重点关注后续的妥协文本草案及针对Title IV高风险供应商定义的博弈。",
     "actions": {
-      "legal": "密切监控 ITRE 委员会整合各方修正案的汇总草案，重点评估其对 ICT 供应链安全合规性定义的微调。",
-      "gr": "继续保持与匈牙利、斯洛文尼亚及克罗地亚驻欧议会代表的接触，尤其需关注他们在数字主权议题上的立场与 ITRE 主流意见是否存在分歧。",
-      "supply_chain": "针对第四编中远程运维限制的条款进行压力测试，提前准备应对潜在的合规变更需求。"
+      "legal": "继续监测欧洲议会ITRE委员会关于ICT供应链条款（Title IV）的修正案文本流出。",
+      "gr": "加强对匈牙利（HU）、斯洛文尼亚（SI）、克罗地亚（HR）在网安工作组（HWPCI）及理事会层面的游说接触，获取各成员国对关键资产限制期限的立场基调。",
+      "supply_chain": "针对第110条关键资产范围（RAN/卫星网），提前评估现有供应商库在该法案下潜在的合规性风险与远程运维合规差距。"
     }
   },
-  "generated_at": "2026-12-18 13:41 UTC",
-  "updated_at": "2026-12-18",
+  "generated_at": "2026-12-21 06:54 UTC",
+  "updated_at": "2026-12-21",
   "added_events_count": 0
 }
