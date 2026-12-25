@@ -1,38 +1,29 @@
 {
-  "new_events": [
-    {
-      "id": "auto-20261225-001",
-      "date": "2026-12-10",
-      "zh": "BUDG委员会通过关于CSA2的预算意见",
-      "en": "BUDG Committee adopts opinion on CSA2",
-      "summaryZh": "欧洲议会预算委员会（BUDG）正式通过了关于CSA2（2026/0011(COD)）的预算意见报告（BUDG-AD-788809），确认了该法案的财政与资源框架。",
-      "summaryEn": "The EP Committee on Budgets (BUDG) officially adopted its opinion (BUDG-AD-788809) regarding the Cybersecurity Act 2 (CSA2), formalizing the budgetary and resource implications of the proposed regulation.",
-      "track": "parliament",
-      "kind": "milestone",
-      "level": "outcome",
-      "ref": "BUDG-AD-788809",
-      "url": "https://data.europarl.europa.eu/",
-      "gapZh": "尚需确认BUDG意见中关于ENISA预算扩张的具体限制条件。",
-      "scope": "dossier",
-      "bodyCode": "itre"
-    }
-  ],
+  "new_events": [],
   "country_updates": [
     {
       "code": "HU",
-      "noteZh": "目前在议会层面的影子报告员（Shadow Rapporteur）机制中，HU所属党团已明确参与讨论，重点关注主权网络安全框架与欧盟监管权力的平衡。"
+      "noteZh": "匈牙利代表团持续关注CSA2中关于成员国自主认定ICT高风险供应商的权力范围，预计在后续理事会工作组讨论中，HU将要求进一步明确第100条与国家主权间的法律边界。"
+    },
+    {
+      "code": "SI",
+      "noteZh": "斯洛文尼亚暂未提出新的书面修正案，但其内部正在评估附件II中针对关键资产的扩展定义对本国基础设施建设成本的影响。"
+    },
+    {
+      "code": "HR",
+      "noteZh": "克罗地亚在非正式交流中表现出对第110条提到的卫星网安全准入规则的极高兴趣，担忧该条款与现有卫星运营商的合规性产生冲突。"
     }
   ],
   "advisory": {
     "risk_level": "黄",
-    "core_assessment": "CSA2立法已进入委员会意见整合的关键阶段，BUDG与IMCO意见已定稿，ITRE作为牵头委员会即将进入修正案收尾工作。虽然当前没有出现阻碍性否决，但围绕高风险供应商认定标准的博弈正从公开表态转向幕后谈判。",
+    "core_assessment": "立法进入议会修正案整理阶段（ITRE/IMCO），BUDG已完成预算评估。目前重点在于ITRE内部关于ICT供应链安全(Title IV)的拉锯，高风险供应商认定权力的下放与统筹是核心分歧。各委员会意见正在收敛，需防范在关键资产清单(Annex II)上的范围扩大风险。",
     "actions": {
-      "legal": "密切跟踪ITRE委员会关于第四编（ICT供应链安全）修正案的投票结果，特别是针对高风险供应商认定定义的宽严程度。",
-      "gr": "在匈牙利、斯洛文尼亚与克罗地亚的代表团中，重点向其游说关于‘36个月退出期限’对中小运营商业务连续性影响的风险评估。",
-      "supply_chain": "针对第110条关键资产范围定义，建议提前对现有RAN与核心网存量设备进行合规缺口预判，防止法规突袭导致设备强制更替。"
+      "legal": "请法务部梳理近期提交的ITRE修正案，重点核对针对第104条供应商限制的法律措辞，识别是否存在歧视性条款。",
+      "gr": "请GR团队在本周内尝试与HU、SI、HR代表团助理建立联系，确认其在“高风险供应商认定机制”中的最终诉求倾向。",
+      "supply_chain": "供应链部门需针对附件II的资产清单进行预判分析，评估一旦“卫星网”纳入强制准入审查，现有备份供应商的准入合规缺口。"
     }
   },
-  "generated_at": "2026-12-25 06:56 UTC",
+  "generated_at": "2026-12-25 13:43 UTC",
   "updated_at": "2026-12-25",
   "added_events_count": 0
 }
